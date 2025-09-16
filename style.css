@@ -9,7 +9,7 @@ height: 100vh;
 form{
 background-color: rgb(73, 72, 75);
 padding: 10px;
-width: 100%;
+width: 300px;
 display: flex;
 flex-wrap: wrap;
 gap: 5px;
